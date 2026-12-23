@@ -1,33 +1,90 @@
 PODS:
   - Flutter (1.0.0)
-  - imgly_camera (1.79.0):
+  - imgly_camera (1.89.1):
     - Flutter
-    - IMGLYCamera (= 1.79.0)
-  - imgly_editor (1.79.0):
+    - IMGLYCamera (= 1.89.1)
+    - IMGLYTraits (= 1.89.1)
+  - imgly_editor (1.89.1):
     - Flutter
-    - IMGLYUI (= 1.79.0)
-  - IMGLYApparelEditor (1.79.0):
-    - IMGLYEditor (= 1.79.0)
-  - IMGLYCamera (1.79.0):
-    - IMGLYCoreUI (= 1.79.0)
-  - IMGLYCore (1.79.0):
-    - IMGLYEngine (= 1.79.0)
-  - IMGLYCoreUI (1.79.0):
-    - IMGLYCore (= 1.79.0)
+    - IMGLYTraits (= 1.89.1)
+    - IMGLYUI/All (= 1.89.1)
+  - IMGLYApparelEditor (1.89.1):
+    - IMGLYEditor (= 1.89.1)
+  - IMGLYCamera (1.89.1):
+    - IMGLYCoreUI (= 1.89.1)
+  - IMGLYCore (1.89.1):
+    - IMGLYEngine (= 1.89.1)
+  - IMGLYCoreUI (1.89.1):
+    - IMGLYCore (= 1.89.1)
     - Kingfisher (>= 7.10.0)
     - SwiftUIIntrospect (~> 1.1.2)
-  - IMGLYDesignEditor (1.79.0):
-    - IMGLYEditor (= 1.79.0)
-  - IMGLYEditor (1.79.0):
-    - IMGLYCamera (= 1.79.0)
-  - IMGLYEngine (1.79.0)
-  - IMGLYPhotoEditor (1.79.0):
-    - IMGLYEditor (= 1.79.0)
-  - IMGLYPostcardEditor (1.79.0):
-    - IMGLYEditor (= 1.79.0)
-  - IMGLYUI (1.79.0):
-    - IMGLYUI/All (= 1.79.0)
-  - IMGLYUI/All (1.79.0):
+  - IMGLYDesignEditor (1.89.1):
+    - IMGLYEditor (= 1.89.1)
+  - IMGLYEditor (1.89.1):
+    - IMGLYCamera (= 1.89.1)
+  - IMGLYEngine (1.89.1)
+  - IMGLYPhotoEditor (1.89.1):
+    - IMGLYEditor (= 1.89.1)
+  - IMGLYPostcardEditor (1.89.1):
+    - IMGLYEditor (= 1.89.1)
+  - IMGLYTraits (1.89.1):
+    - IMGLYTraits/image_avif_encode (= 1.89.1)
+    - IMGLYTraits/image_dib_decode (= 1.89.1)
+    - IMGLYTraits/image_dib_encode (= 1.89.1)
+    - IMGLYTraits/image_exr_decode (= 1.89.1)
+    - IMGLYTraits/image_exr_encode (= 1.89.1)
+    - IMGLYTraits/image_ico_decode (= 1.89.1)
+    - IMGLYTraits/image_jxl_decode (= 1.89.1)
+    - IMGLYTraits/image_jxl_encode (= 1.89.1)
+    - IMGLYTraits/image_netpbm_decode (= 1.89.1)
+    - IMGLYTraits/image_netpbm_encode (= 1.89.1)
+    - IMGLYTraits/image_pfm_decode (= 1.89.1)
+    - IMGLYTraits/image_qoi_decode (= 1.89.1)
+    - IMGLYTraits/image_qoi_encode (= 1.89.1)
+    - IMGLYTraits/image_radiance_decode (= 1.89.1)
+    - IMGLYTraits/image_raw_decode (= 1.89.1)
+    - IMGLYTraits/image_tga_decode (= 1.89.1)
+    - IMGLYTraits/image_tiff_decode (= 1.89.1)
+    - IMGLYTraits/image_tiff_encode (= 1.89.1)
+  - IMGLYTraits/Core (1.89.1):
+    - IMGLYEngine (= 1.89.1)
+  - IMGLYTraits/image_avif_encode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_dib_decode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_dib_encode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_exr_decode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_exr_encode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_ico_decode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_jxl_decode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_jxl_encode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_netpbm_decode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_netpbm_encode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_pfm_decode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_qoi_decode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_qoi_encode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_radiance_decode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_raw_decode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_tga_decode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_tiff_decode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYTraits/image_tiff_encode (1.89.1):
+    - IMGLYTraits/Core
+  - IMGLYUI/All (1.89.1):
     - IMGLYUI/ApparelEditor
     - IMGLYUI/Camera
     - IMGLYUI/Core
@@ -37,29 +94,29 @@ PODS:
     - IMGLYUI/PhotoEditor
     - IMGLYUI/PostcardEditor
     - IMGLYUI/VideoEditor
-  - IMGLYUI/ApparelEditor (1.79.0):
-    - IMGLYApparelEditor (= 1.79.0)
-  - IMGLYUI/Camera (1.79.0):
-    - IMGLYCamera (= 1.79.0)
-  - IMGLYUI/Core (1.79.0):
-    - IMGLYCore (= 1.79.0)
-  - IMGLYUI/CoreUI (1.79.0):
-    - IMGLYCoreUI (= 1.79.0)
-  - IMGLYUI/DesignEditor (1.79.0):
-    - IMGLYDesignEditor (= 1.79.0)
-  - IMGLYUI/Editor (1.79.0):
-    - IMGLYEditor (= 1.79.0)
-  - IMGLYUI/PhotoEditor (1.79.0):
-    - IMGLYPhotoEditor (= 1.79.0)
-  - IMGLYUI/PostcardEditor (1.79.0):
-    - IMGLYPostcardEditor (= 1.79.0)
-  - IMGLYUI/VideoEditor (1.79.0):
-    - IMGLYVideoEditor (= 1.79.0)
-  - IMGLYVideoEditor (1.79.0):
-    - IMGLYEditor (= 1.79.0)
+  - IMGLYUI/ApparelEditor (1.89.1):
+    - IMGLYApparelEditor (= 1.89.1)
+  - IMGLYUI/Camera (1.89.1):
+    - IMGLYCamera (= 1.89.1)
+  - IMGLYUI/Core (1.89.1):
+    - IMGLYCore (= 1.89.1)
+  - IMGLYUI/CoreUI (1.89.1):
+    - IMGLYCoreUI (= 1.89.1)
+  - IMGLYUI/DesignEditor (1.89.1):
+    - IMGLYDesignEditor (= 1.89.1)
+  - IMGLYUI/Editor (1.89.1):
+    - IMGLYEditor (= 1.89.1)
+  - IMGLYUI/PhotoEditor (1.89.1):
+    - IMGLYPhotoEditor (= 1.89.1)
+  - IMGLYUI/PostcardEditor (1.89.1):
+    - IMGLYPostcardEditor (= 1.89.1)
+  - IMGLYUI/VideoEditor (1.89.1):
+    - IMGLYVideoEditor (= 1.89.1)
+  - IMGLYVideoEditor (1.89.1):
+    - IMGLYEditor (= 1.89.1)
   - integration_test (0.0.1):
     - Flutter
-  - Kingfisher (8.11.0)
+  - Kingfisher (8.16.0)
   - SwiftUIIntrospect (1.1.4)
 
 DEPENDENCIES:
@@ -69,7 +126,7 @@ DEPENDENCIES:
   - integration_test (from `.symlinks/plugins/integration_test/ios`)
 
 SPEC REPOS:
-  trunk:
+  https://github.com/imgly/cesdk-specs.git:
     - IMGLYApparelEditor
     - IMGLYCamera
     - IMGLYCore
@@ -79,8 +136,10 @@ SPEC REPOS:
     - IMGLYEngine
     - IMGLYPhotoEditor
     - IMGLYPostcardEditor
+    - IMGLYTraits
     - IMGLYUI
     - IMGLYVideoEditor
+  trunk:
     - Kingfisher
     - SwiftUIIntrospect
 
@@ -95,24 +154,25 @@ EXTERNAL SOURCES:
     :path: ".symlinks/plugins/integration_test/ios"
 
 SPEC CHECKSUMS:
-  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
-  imgly_camera: ecb520cc5f92476d2ecfa656f9fcdbf8b834420b
-  imgly_editor: 15f6ee55ada6f6986e35cc93942fb3a0628ec552
-  IMGLYApparelEditor: ea2c851302b4e2970fd72b6bc492eeedffd04f95
-  IMGLYCamera: a4fee8b749f20d629dadaf5d505a0599f717142b
-  IMGLYCore: 93386a9bc8a9d9d971e3ca2d03ec469f2353cb5e
-  IMGLYCoreUI: 50c377b2f0cac1fabb9248be8c04b9ea9de91c22
-  IMGLYDesignEditor: 318619bc1a3e8868b58d6c328b16714689c159a8
-  IMGLYEditor: 355430260f86d715e69189b383ee27b46be310ac
-  IMGLYEngine: a5ddc61a9f40f7434b457aa1cc6ed0a45134ddd0
-  IMGLYPhotoEditor: 550c0a4f49e4a0972848cad20fdb2da9e0247f04
-  IMGLYPostcardEditor: 271165a19f95b8a14db1fb59b45eee12435d42f8
-  IMGLYUI: a387178a38beb1559bb9d6479e2421ad1ee3fc85
-  IMGLYVideoEditor: 551b7a0dc42c6e9fec515de5b9388d089743b5c9
+  Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
+  imgly_camera: ea543409552445539fbe5ebf0cb9a97da234b98f
+  imgly_editor: 07814d72a43529b30795bad82c5e03750cc4fb74
+  IMGLYApparelEditor: d5882bf0111d59d825df1b94880d13678618c86b
+  IMGLYCamera: fce9818f2bf590565d508e3a5c3e4fb78e87ba39
+  IMGLYCore: 521c0a6265e757598ddb22691a51c1a878dbc58e
+  IMGLYCoreUI: fb11c256108290e8ab540f45eb8da8be0d699e18
+  IMGLYDesignEditor: 5f1218d75925947a18c5f27180821912a658e636
+  IMGLYEditor: 2c4498dee6e1125d323e5a2d0490d981006932c2
+  IMGLYEngine: b0ed9991c6d9e6e3d9c727d9ae8e8e27012ab884
+  IMGLYPhotoEditor: aa21c4eddf8f5a2526c2201761a4f980f8d093f9
+  IMGLYPostcardEditor: 361565975627de65bad74240b1d1ece925eec15f
+  IMGLYTraits: 69a69f91920430f5f652be9a1247a45e068544f0
+  IMGLYUI: 735bc76155394bbf1801e634809602710df43b50
+  IMGLYVideoEditor: ea30bddd2aedd184e6f60f29895091a949c2ab44
   integration_test: 4a889634ef21a45d28d50d622cf412dc6d9f586e
-  Kingfisher: ee4ff4936d5b399164b6d01a0dfc0388583287b6
+  Kingfisher: b329a33a08cbdc616d53629d08b4eef8eacd865a
   SwiftUIIntrospect: 434b406dc6f5e30744bb6e180f90343f6a8eba8c
 
-PODFILE CHECKSUM: 333aa4f75bcc8ae568c13247f795ffda8a6fa023
+PODFILE CHECKSUM: 67f28a5f13de1961bf542cfb1b9ad1fd2f6cd249
 
-COCOAPODS: 1.16.2
+COCOAPODS: 1.17.0
